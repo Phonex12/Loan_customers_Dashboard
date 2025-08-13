@@ -1,0 +1,1001 @@
+﻿Customer ID,Name,Age,Gender,Region,Account Type,Total Balance
+CUST0001,Abhilash,45,Female,West,Current,127505.78
+CUST0002,Aditi,55,Female,East,Current,446206.65
+CUST0003,Ajay,37,Male,East,Fixed Deposit,348486.83
+CUST0004,Akshay,30,Female,West,Savings,65813.21
+CUST0005,Alok,35,Male,West,Savings,214204.97
+CUST0006,Aman,60,Female,East,Current,29908.3
+CUST0007,Amar,48,Female,North,Current,409193.77
+CUST0008,Amit,65,Female,West,Savings,338779.83
+CUST0009,Amrita,21,Male,East,Savings,131954.02
+CUST0010,Anil,50,Female,West,Current,454760.37
+CUST0011,Anita,37,Female,West,Current,329444.9
+CUST0012,Anjali,42,Male,East,Current,220993.52
+CUST0013,Ankita,53,Male,South,Current,65779.29
+CUST0014,Ankur,58,Male,South,Current,380899.86
+CUST0015,Anmol,18,Female,West,Current,176539.1
+CUST0016,Arjun,28,Female,East,Fixed Deposit,194345.8
+CUST0017,Ashish,21,Male,West,Savings,42521.62
+CUST0018,Ashwin,53,Male,South,Fixed Deposit,71285.31
+CUST0019,Avinash,57,Female,North,Savings,23526.08
+CUST0020,Bharat,20,Female,East,Fixed Deposit,464322.75
+CUST0021,Bhavna,32,Male,West,Current,445192.48
+CUST0022,Chandan,43,Female,West,Fixed Deposit,29661.73
+CUST0023,Charu,58,Female,East,Savings,481079.27
+CUST0024,Chetan,32,Female,South,Savings,73352.26
+CUST0025,Chitra,41,Female,North,Fixed Deposit,233630.57
+CUST0026,Dilip,44,Male,North,Current,426029.55
+CUST0027,Divya,59,Female,South,Savings,53352.08
+CUST0028,Dushyant,42,Female,East,Current,249862.27
+CUST0029,Esha,40,Male,North,Current,330886.59
+CUST0030,Gaurav,59,Female,West,Current,96304.3
+CUST0031,Geeta,58,Male,North,Current,322351.86
+CUST0032,Gopal,59,Female,East,Fixed Deposit,146332.76
+CUST0033,Himani,24,Male,South,Fixed Deposit,34725.41
+CUST0034,Isha,31,Female,South,Fixed Deposit,247161.73
+CUST0035,Jaya,38,Female,East,Fixed Deposit,473209.4
+CUST0036,Kajal,53,Female,East,Current,8084.75
+CUST0037,Kalpana,42,Male,South,Savings,21325.47
+CUST0038,Karan,57,Male,South,Savings,130978.5
+CUST0039,Kartik,40,Female,South,Savings,53474.98
+CUST0040,Kiran,28,Female,East,Current,155654.99
+CUST0041,Komal,42,Female,West,Fixed Deposit,239578.76
+CUST0042,Krishna,19,Female,North,Savings,264946.43
+CUST0043,Lata,65,Female,East,Current,61227.44
+CUST0044,Madhuri,29,Female,East,Current,280925.84
+CUST0045,Manish,20,Male,West,Savings,191595.57
+CUST0046,Meena,53,Male,South,Current,91638.46
+CUST0047,Mohit,48,Female,West,Fixed Deposit,418340.99
+CUST0048,Mukesh,48,Female,East,Savings,183874.32
+CUST0049,Neha,23,Female,East,Current,237402.33
+CUST0050,Nikhil,53,Female,South,Savings,64006.71
+CUST0051,Nirmala,35,Female,West,Current,167232.43
+CUST0052,Nisha,56,Male,West,Current,385110.45
+CUST0053,Pankaj,25,Female,North,Fixed Deposit,408739.88
+CUST0054,Pooja,31,Female,South,Fixed Deposit,24137.33
+CUST0055,Pradeep,48,Female,South,Current,423751.32
+CUST0056,Prakash,40,Female,East,Current,146736.21
+CUST0057,Preeti,65,Female,North,Savings,192278.18
+CUST0058,Priya,25,Female,West,Fixed Deposit,77425.19
+CUST0059,Rahul,41,Male,West,Current,420484.54
+CUST0060,Rajesh,43,Male,East,Savings,155484.73
+CUST0061,Rakesh,32,Female,West,Current,392208.69
+CUST0062,Ramesh,33,Female,South,Current,215455.82
+CUST0063,Ravi,21,Male,North,Savings,211579.81
+CUST0064,Rekha,55,Male,West,Savings,200272.95
+CUST0065,Rohan,26,Male,East,Fixed Deposit,215966.61
+CUST0066,Ruchi,46,Male,North,Current,74795.15
+CUST0067,Sagar,22,Female,North,Fixed Deposit,179587.81
+CUST0068,Sakshi,63,Male,South,Fixed Deposit,154630.01
+CUST0069,Saloni,31,Male,East,Current,297407.23
+CUST0070,Sameer,38,Female,West,Fixed Deposit,244028.43
+CUST0071,Sandhya,21,Female,West,Fixed Deposit,82188.93
+CUST0072,Sanjay,31,Male,West,Current,415521.42
+CUST0073,Santosh,41,Male,East,Fixed Deposit,306240.73
+CUST0074,Sapna,53,Female,West,Fixed Deposit,362458.99
+CUST0075,Sarita,33,Male,West,Savings,480696.17
+CUST0076,Satish,46,Female,North,Savings,307283.51
+CUST0077,Seema,62,Female,East,Current,408454.04
+CUST0078,Sharad,27,Female,North,Current,111958.67
+CUST0079,Sheela,65,Female,West,Fixed Deposit,110386.93
+CUST0080,Shivani,65,Female,East,Fixed Deposit,33214.29
+CUST0081,Shruti,57,Male,West,Savings,335845.25
+CUST0082,Siddharth,52,Male,North,Savings,465689.31
+CUST0083,Smita,47,Female,South,Savings,434567.74
+CUST0084,Sonia,63,Male,East,Current,162184.75
+CUST0085,Subhash,23,Female,North,Savings,35484.69
+CUST0086,Sudha,27,Male,South,Current,356567.53
+CUST0087,Sujata,33,Male,West,Savings,381241.38
+CUST0088,Suman,55,Male,South,Savings,166878.61
+CUST0089,Sunita,46,Male,West,Savings,383040.75
+CUST0090,Suresh,56,Female,West,Current,202519.2
+CUST0091,Swati,63,Male,East,Current,404312.8
+CUST0092,Tanvi,37,Male,West,Savings,223966.58
+CUST0093,Tanya,30,Male,East,Current,42849.07
+CUST0094,Tarun,56,Male,West,Current,87033.15
+CUST0095,Trisha,47,Female,East,Fixed Deposit,476070.5
+CUST0096,Uday,22,Female,South,Current,291303
+CUST0097,Uma,50,Female,South,Savings,126459.22
+CUST0098,Upendra,28,Female,West,Savings,32552.84
+CUST0099,Vaibhav,46,Male,North,Fixed Deposit,91004.32
+CUST0100,Vandana,46,Female,South,Fixed Deposit,293158.72
+CUST0101,Varun,42,Female,East,Savings,86659.13
+CUST0102,Vikram,61,Female,North,Fixed Deposit,266180.9
+CUST0103,Vinay,50,Female,North,Current,84408.54
+CUST0104,Vineeta,27,Female,East,Fixed Deposit,124993.63
+CUST0105,Vivek,28,Male,East,Fixed Deposit,33378.41
+CUST0106,Yash,45,Male,West,Fixed Deposit,40115.67
+CUST0107,Yogesh,43,Female,East,Current,48338.87
+CUST0108,Abhay,45,Male,South,Current,430844.77
+CUST0109,Abhinav,20,Female,East,Current,187299.77
+CUST0110,Aditya,31,Male,West,Current,151293.56
+CUST0111,Aishwarya,62,Male,West,Savings,33375.81
+CUST0112,Akanksha,30,Female,South,Current,467483.37
+CUST0113,Amisha,29,Male,East,Fixed Deposit,190423.98
+CUST0114,Anand,58,Male,North,Fixed Deposit,93996.92
+CUST0115,Ananya,34,Female,North,Fixed Deposit,48385.68
+CUST0116,Anita,40,Male,North,Current,41696.14
+CUST0117,Anshul,32,Female,North,Fixed Deposit,238742.35
+CUST0118,Archana,29,Male,North,Current,189381.58
+CUST0119,Asha,41,Female,East,Current,235263.35
+CUST0120,Atul,65,Male,North,Current,99258.23
+CUST0121,Balaji,26,Male,East,Current,178425.89
+CUST0122,Bhavesh,57,Female,South,Fixed Deposit,230665.67
+CUST0123,Bhavna,29,Female,South,Current,473713.75
+CUST0124,Chirag,36,Female,East,Fixed Deposit,448638.85
+CUST0125,Damini,29,Female,North,Current,353489.52
+CUST0126,Darshan,37,Male,West,Savings,158682.59
+CUST0127,Deepak,47,Female,West,Savings,324890.45
+CUST0128,Deepika,28,Male,North,Fixed Deposit,245565.99
+CUST0129,Dev,18,Male,West,Fixed Deposit,448317.89
+CUST0130,Devendra,37,Male,North,Current,235836.6
+CUST0131,Dhruv,42,Male,East,Fixed Deposit,141150.72
+CUST0132,Dinesh,47,Female,West,Fixed Deposit,287117.57
+CUST0133,Ekta,60,Female,North,Savings,404085.33
+CUST0134,Girish,19,Female,West,Current,477477.52
+CUST0135,Gunjan,22,Male,North,Savings,492983.13
+CUST0136,Harsh,21,Female,South,Fixed Deposit,462029.56
+CUST0137,Harsha,45,Male,North,Current,73448.41
+CUST0138,Harshita,60,Male,North,Fixed Deposit,112918.8
+CUST0139,Irfan,65,Male,South,Current,34443.26
+CUST0140,Ishita,32,Male,North,Current,358189.8
+CUST0141,Jitendra,43,Male,West,Savings,488683.44
+CUST0142,Jyoti,32,Female,South,Savings,214875.63
+CUST0143,Kabir,50,Male,South,Fixed Deposit,367900.9
+CUST0144,Kanika,30,Female,East,Fixed Deposit,383898.71
+CUST0145,Kavita,52,Male,East,Savings,368004.09
+CUST0146,Keshav,56,Male,South,Fixed Deposit,498088.03
+CUST0147,Khyati,35,Female,South,Current,79222.71
+CUST0148,Kirti,50,Female,South,Fixed Deposit,212679.35
+CUST0149,Kriti,59,Female,South,Fixed Deposit,430647.97
+CUST0150,Lalita,45,Female,South,Savings,262973.35
+CUST0151,Lokesh,47,Female,East,Current,296092.65
+CUST0152,Madhav,58,Male,North,Fixed Deposit,382106.46
+CUST0153,Mahesh,37,Male,South,Current,437232.09
+CUST0154,Mala,58,Male,East,Current,81284.71
+CUST0155,Manju,61,Female,South,Current,116780.92
+CUST0156,Manoj,27,Female,West,Savings,376054.16
+CUST0157,Megha,19,Male,South,Current,258307.09
+CUST0158,Mihir,57,Female,West,Fixed Deposit,304020.85
+CUST0159,Minakshi,63,Male,East,Savings,377288.56
+CUST0160,Mukta,30,Female,East,Current,49518.79
+CUST0161,Namrata,28,Female,West,Current,208544.41
+CUST0162,Naveen,25,Male,South,Current,144096
+CUST0163,Nidhi,55,Female,South,Savings,112068.2
+CUST0164,Nikesh,64,Female,North,Fixed Deposit,150739.85
+CUST0165,Nilima,46,Female,South,Current,158606.77
+CUST0166,Nimisha,57,Female,North,Savings,10920.3
+CUST0167,Niraj,39,Female,West,Savings,456717.22
+CUST0168,Om,41,Male,North,Fixed Deposit,390559.4
+CUST0169,Palak,59,Male,South,Savings,34797.58
+CUST0170,Parag,25,Female,West,Savings,333040.58
+CUST0171,Parul,37,Female,North,Savings,215083.5
+CUST0172,Payal,38,Male,South,Savings,341925.49
+CUST0173,Prachi,64,Male,West,Savings,271973.38
+CUST0174,Pragya,19,Female,East,Savings,250176.99
+CUST0175,Prashant,46,Female,West,Fixed Deposit,319951.98
+CUST0176,Pratik,28,Male,South,Savings,476083.77
+CUST0177,Prema,34,Female,East,Current,166847.72
+CUST0178,Priyanshi,42,Male,West,Fixed Deposit,407755.88
+CUST0179,Puneet,61,Female,North,Savings,10216.4
+CUST0180,Pushpa,57,Female,East,Current,251023.15
+CUST0181,Radhika,56,Female,West,Current,305354.72
+CUST0182,Raj,38,Female,North,Fixed Deposit,78852.75
+CUST0183,Rajeev,65,Male,West,Savings,236506.81
+CUST0184,Rajiv,57,Female,West,Current,245325.47
+CUST0185,Rakhi,26,Male,South,Current,37903.17
+CUST0186,Ranveer,43,Male,South,Current,201689.81
+CUST0187,Rashmi,54,Male,East,Savings,244804.49
+CUST0188,Ravindra,47,Female,North,Savings,133369.28
+CUST0189,Renuka,65,Male,West,Fixed Deposit,123835.68
+CUST0190,Ritika,55,Female,South,Fixed Deposit,495164.31
+CUST0191,Rohit,53,Female,West,Current,134212.38
+CUST0192,Romesh,63,Male,West,Fixed Deposit,180855.68
+CUST0193,Roopa,36,Female,North,Fixed Deposit,359274.83
+CUST0194,Rubina,31,Male,South,Fixed Deposit,300650.89
+CUST0195,Sachin,27,Female,North,Current,130889.87
+CUST0196,Sadhana,22,Male,North,Current,415014.11
+CUST0197,Sahil,37,Female,South,Savings,187679.73
+CUST0198,Saina,43,Female,South,Savings,41875.81
+CUST0199,Saket,55,Male,West,Fixed Deposit,135216.3
+CUST0200,Salman,26,Female,East,Savings,276220.41
+CUST0201,Samar,41,Female,East,Current,435312.9
+CUST0202,Samir,61,Male,East,Fixed Deposit,45403.68
+CUST0203,Sandip,43,Male,South,Fixed Deposit,209434.62
+CUST0204,Saroj,46,Female,South,Current,46257.48
+CUST0205,Shaheen,59,Female,East,Savings,82303.13
+CUST0206,Shalini,35,Female,South,Savings,209645.2
+CUST0207,Sharanya,53,Male,North,Current,323453.94
+CUST0208,Sharvan,42,Female,South,Savings,486774.67
+CUST0209,Shekhar,46,Female,East,Savings,132956.55
+CUST0210,Shikha,34,Female,East,Fixed Deposit,198822.09
+CUST0211,Shilpa,44,Female,West,Fixed Deposit,157351.02
+CUST0212,Shreya,37,Female,East,Current,213226.75
+CUST0213,Siddhi,25,Female,South,Current,127246.17
+CUST0214,Simran,65,Female,North,Savings,177823.69
+CUST0215,Sonal,38,Male,West,Savings,71886.14
+CUST0216,Srinivas,20,Male,North,Fixed Deposit,377985.45
+CUST0217,Sudeep,63,Male,North,Fixed Deposit,371735.01
+CUST0218,Sudhir,39,Male,South,Fixed Deposit,167831.4
+CUST0219,Supriya,30,Female,South,Savings,368803.72
+CUST0220,Sushil,28,Female,East,Fixed Deposit,418403.48
+CUST0221,Sweta,24,Male,West,Fixed Deposit,110997.93
+CUST0222,Tushar,32,Female,North,Current,177996.9
+CUST0223,Umesh,47,Female,West,Savings,130252.5
+CUST0224,Vikash,37,Male,North,Fixed Deposit,351109.96
+CUST0225,Vinod,42,Female,South,Fixed Deposit,183121.91
+CUST0226,Virendra,57,Female,West,Savings,21031
+CUST0227,Yamini,65,Female,South,Savings,334078.72
+CUST0228,Yuvraj,46,Male,South,Current,440498.73
+CUST0229,Zarina,24,Male,East,Savings,466151.68
+CUST0230,Aadesh,56,Male,South,Current,404434.17
+CUST0231,Aaditi,54,Female,South,Savings,371664.54
+CUST0232,Aakash,29,Male,North,Fixed Deposit,144998.98
+CUST0233,Aashish,32,Male,East,Current,163419.02
+CUST0234,Abhishek,44,Male,North,Savings,116715.98
+CUST0235,Achal,47,Male,South,Savings,138139.11
+CUST0236,Adarsh,55,Male,East,Current,432579.75
+CUST0237,Aditi,21,Female,North,Fixed Deposit,441476.13
+CUST0238,Advait,37,Male,West,Current,314972.31
+CUST0239,Akshata,45,Male,West,Current,429302.73
+CUST0240,Amitesh,47,Male,East,Savings,187605.97
+CUST0241,Ankush,60,Male,East,Fixed Deposit,18891.2
+CUST0242,Anuradha,41,Male,South,Current,77442.1
+CUST0243,Arpita,52,Male,West,Savings,145080.73
+CUST0244,Aryan,27,Female,West,Savings,159159.41
+CUST0245,Ashok,25,Female,South,Savings,276408.08
+CUST0246,Avni,34,Female,North,Fixed Deposit,448128.06
+CUST0247,Bhargav,36,Male,South,Current,332571.88
+CUST0248,Bina,40,Male,East,Fixed Deposit,415887.33
+CUST0249,Chaya,52,Male,East,Savings,475478.45
+CUST0250,Chintan,46,Female,West,Current,432917.29
+CUST0251,Deepti,54,Female,East,Current,399195.99
+CUST0252,Dhananjay,21,Female,East,Fixed Deposit,482110.12
+CUST0253,Dharma,63,Female,East,Current,220299.49
+CUST0254,Dhvani,53,Male,South,Fixed Deposit,177400.73
+CUST0255,Durga,62,Male,East,Fixed Deposit,356929.13
+CUST0256,Ganesh,25,Female,East,Current,279463.31
+CUST0257,Garima,53,Male,West,Current,290080.58
+CUST0258,Gaurang,48,Female,North,Current,278182.91
+CUST0259,Gulab,60,Female,East,Savings,462700.14
+CUST0260,Gunjan,49,Female,West,Fixed Deposit,272361.04
+CUST0261,Harini,64,Male,North,Fixed Deposit,149735.61
+CUST0262,Hemant,37,Female,East,Fixed Deposit,361297.27
+CUST0263,Himanshu,38,Male,North,Savings,32927.8
+CUST0264,Indira,51,Male,East,Fixed Deposit,189706.13
+CUST0265,Ishwar,50,Female,South,Fixed Deposit,154445.95
+CUST0266,Jagruti,41,Male,East,Savings,467978.71
+CUST0267,Janardhan,38,Female,West,Current,425710.68
+CUST0268,Janvi,34,Male,East,Savings,92827
+CUST0269,Jayant,41,Female,South,Current,197437.08
+CUST0270,Jitendra,21,Female,West,Savings,436173.77
+CUST0271,Jyotsna,37,Female,South,Savings,267104.47
+CUST0272,Kabir,18,Male,North,Fixed Deposit,300986.22
+CUST0273,Kajol,63,Male,South,Fixed Deposit,327379.4
+CUST0274,Kalyani,51,Male,East,Current,393519.7
+CUST0275,Kamlesh,30,Female,North,Savings,399111.34
+CUST0276,Kanchan,33,Male,North,Fixed Deposit,227902.98
+CUST0277,Kantilal,54,Female,West,Fixed Deposit,82400.54
+CUST0278,Kapil,27,Male,North,Current,243985.31
+CUST0279,Karuna,39,Male,North,Savings,81651.71
+CUST0280,Khushboo,50,Male,South,Savings,260658.35
+CUST0281,Kishor,19,Female,North,Current,116206.84
+CUST0282,Kishore,24,Male,South,Savings,293193.15
+CUST0283,Kriti,29,Female,West,Fixed Deposit,152541.6
+CUST0284,Kunal,50,Female,North,Fixed Deposit,86926.84
+CUST0285,Laxman,35,Male,East,Fixed Deposit,261394.12
+CUST0286,Leela,23,Male,East,Current,421242.15
+CUST0287,Lokendra,63,Male,South,Fixed Deposit,254181.58
+CUST0288,Madhukar,43,Female,West,Fixed Deposit,474790.58
+CUST0289,Mahendra,38,Male,East,Current,325648.57
+CUST0290,Malvika,39,Female,West,Fixed Deposit,490758.23
+CUST0291,Mamta,30,Female,South,Current,78840.31
+CUST0292,Manik,27,Male,West,Fixed Deposit,363146.19
+CUST0293,Mansi,51,Male,East,Fixed Deposit,331107.63
+CUST0294,Mayur,59,Female,East,Current,143215.04
+CUST0295,Meenal,43,Male,South,Fixed Deposit,311249.37
+CUST0296,Meera,36,Female,East,Savings,218368.34
+CUST0297,Mohan,42,Female,North,Current,441713.35
+CUST0298,Monika,39,Male,North,Fixed Deposit,122005.74
+CUST0299,Mukund,56,Male,East,Savings,32346.63
+CUST0300,Nalini,35,Female,South,Current,490235.52
+CUST0301,Nandan,20,Male,South,Current,30628.95
+CUST0302,Navya,30,Female,West,Current,471933.01
+CUST0303,Neelam,47,Female,North,Current,153290.13
+CUST0304,Neeraj,29,Female,South,Current,77857.14
+CUST0305,Nikita,51,Male,North,Savings,232926.78
+CUST0306,Nilesh,47,Female,South,Current,169356.33
+CUST0307,Nilima,27,Female,West,Savings,245754.87
+CUST0308,Nirav,21,Male,West,Savings,237726.78
+CUST0309,Nishant,50,Female,South,Savings,224854.6
+CUST0310,Padma,28,Female,South,Savings,79710.7
+CUST0311,Palash,38,Male,East,Savings,91627.12
+CUST0312,Pallavi,42,Male,West,Savings,246012.97
+CUST0313,Pankaj,48,Male,South,Savings,233020.33
+CUST0314,Paras,27,Female,West,Current,362368.52
+CUST0315,Piyush,49,Female,South,Current,189541.51
+CUST0316,Prahlad,18,Male,East,Savings,425081.94
+CUST0317,Pranay,24,Female,North,Current,172607.26
+CUST0318,Prateek,27,Female,North,Savings,258060.05
+CUST0319,Priyanka,57,Male,South,Savings,428313.94
+CUST0320,Punit,54,Male,North,Current,87210.76
+CUST0321,Radha,59,Male,North,Fixed Deposit,41740.89
+CUST0322,Raghu,50,Female,East,Fixed Deposit,310842.32
+CUST0323,Rajani,28,Female,South,Savings,47983.66
+CUST0324,Rajendra,25,Male,East,Current,314565.67
+CUST0325,Rajeshwari,39,Male,West,Fixed Deposit,147661.1
+CUST0326,Rajni,30,Female,South,Savings,416541.59
+CUST0327,Rameshwar,27,Female,East,Fixed Deposit,408483.22
+CUST0328,Ranjan,38,Male,East,Current,334238.99
+CUST0329,Ranjit,53,Female,South,Current,286181.28
+CUST0330,Rashi,47,Female,West,Savings,353575.42
+CUST0331,Reena,36,Male,West,Current,17952.83
+CUST0332,Riddhi,44,Male,North,Savings,275609.9
+CUST0333,Riya,40,Male,East,Fixed Deposit,75910.22
+CUST0334,Rohini,49,Male,West,Current,205771.17
+CUST0335,Ronak,23,Female,South,Savings,19897.67
+CUST0336,Ruchita,56,Male,South,Fixed Deposit,497915.82
+CUST0337,Sadhika,54,Male,South,Savings,9807.05
+CUST0338,Sai,35,Female,East,Current,366071.95
+CUST0339,Sakina,41,Female,North,Fixed Deposit,356819.46
+CUST0340,Sanjeev,27,Female,South,Fixed Deposit,72337.62
+CUST0341,Sapna,56,Female,South,Savings,70886.74
+CUST0342,Sargam,57,Female,East,Fixed Deposit,11837.09
+CUST0343,Sarojini,43,Male,South,Savings,307117.2
+CUST0344,Sejal,19,Female,North,Fixed Deposit,444090.93
+CUST0345,Shaista,26,Female,South,Fixed Deposit,248558.13
+CUST0346,Sharanya,46,Female,East,Savings,163752.17
+CUST0347,Sharvani,65,Female,South,Fixed Deposit,277505.71
+CUST0348,Sheena,21,Female,North,Current,293907.77
+CUST0349,Sheetal,52,Female,East,Fixed Deposit,87435.84
+CUST0350,Shraddha,37,Female,North,Savings,225038.23
+CUST0351,Shrinivas,23,Male,North,Fixed Deposit,400995.22
+CUST0352,Shyam,20,Female,North,Current,428063.67
+CUST0353,Simran,53,Female,North,Savings,208231.72
+CUST0354,Sindhu,43,Female,East,Current,70582.07
+CUST0355,Sneha,39,Female,North,Savings,339801.19
+CUST0356,Sonalika,23,Male,East,Savings,270658.01
+CUST0357,Soumya,41,Male,South,Fixed Deposit,336223.72
+CUST0358,Subodh,19,Female,East,Savings,373933.8
+CUST0359,Sudarshan,49,Male,South,Current,38635.74
+CUST0360,Sujit,40,Female,South,Current,143094.45
+CUST0361,Sumit,44,Male,North,Current,141506.94
+CUST0362,Sundar,63,Female,South,Fixed Deposit,133890.52
+CUST0363,Sunil,30,Male,South,Savings,15866.43
+CUST0364,Swapnil,52,Female,North,Savings,201261.44
+CUST0365,Tanmay,25,Female,North,Fixed Deposit,42876.31
+CUST0366,Tejal,37,Male,West,Fixed Deposit,439617.02
+CUST0367,Tina,59,Female,South,Fixed Deposit,12289.8
+CUST0368,Tripti,55,Female,South,Current,145480.09
+CUST0369,Trupti,34,Female,South,Savings,249961.62
+CUST0370,Tulsi,45,Female,East,Current,467777.75
+CUST0371,Umang,44,Male,South,Savings,59621.23
+CUST0372,Upasana,30,Female,South,Fixed Deposit,452917.15
+CUST0373,Urvashi,28,Male,South,Current,440049.03
+CUST0374,Vaishali,64,Female,East,Current,211737.04
+CUST0375,Vasundhara,59,Female,East,Fixed Deposit,294183.69
+CUST0376,Veena,56,Male,East,Savings,12563.37
+CUST0377,Vidya,50,Female,North,Fixed Deposit,262439.93
+CUST0378,Vikas,47,Male,East,Fixed Deposit,294374.79
+CUST0379,Vinita,37,Male,North,Current,499746.44
+CUST0380,Vivekananda,26,Male,South,Current,184778.68
+CUST0381,Yamini,41,Male,North,Current,204845.09
+CUST0382,Zoya,61,Female,North,Savings,61793.24
+CUST0383,Arjun,34,Female,East,Savings,13837.71
+CUST0384,Bhanu,40,Male,North,Current,10357.11
+CUST0385,Chandresh,53,Female,North,Current,494884.23
+CUST0386,Deependra,47,Male,North,Fixed Deposit,269601.45
+CUST0387,Esha,30,Female,North,Fixed Deposit,185651.22
+CUST0388,Gautam,31,Female,North,Fixed Deposit,136673.44
+CUST0389,Hitesh,52,Female,West,Fixed Deposit,415985.97
+CUST0390,Indu,24,Female,East,Savings,393284.74
+CUST0391,Jaya,38,Male,North,Current,317075.89
+CUST0392,Kamal,25,Female,North,Fixed Deposit,280431.95
+CUST0393,Kishan,36,Female,West,Savings,354108.37
+CUST0394,Madan,20,Male,North,Savings,57681.8
+CUST0395,Naveena,35,Female,West,Savings,465817.43
+CUST0396,Omkar,23,Female,North,Savings,65196.66
+CUST0397,Rajat,23,Male,East,Current,439479.36
+CUST0398,Sanjana,45,Female,West,Savings,306276.35
+CUST0399,Tara,56,Female,South,Current,187753.5
+CUST0400,Udayan,65,Male,East,Fixed Deposit,275473.42
+CUST0401,Veer,19,Female,North,Savings,127498.6
+CUST0402,Yogendra,43,Female,West,Fixed Deposit,356361.02
+CUST0403,Ajit,50,Female,East,Savings,122713.74
+CUST0404,Devika,60,Female,North,Fixed Deposit,111706.94
+CUST0405,Hemang,44,Female,North,Current,278499.47
+CUST0406,Ira,58,Male,East,Fixed Deposit,231462.47
+CUST0407,Kesar,46,Male,East,Fixed Deposit,279598.41
+CUST0408,Maheshwari,62,Female,East,Current,125328.76
+CUST0409,Nandini,65,Female,South,Current,174032.18
+CUST0410,Rajeevi,64,Male,North,Current,489180.19
+CUST0411,Sameera,40,Male,East,Savings,292293.94
+CUST0412,Varsha,24,Male,West,Fixed Deposit,57156.41
+CUST0413,Zahra,58,Female,East,Savings,426666.31
+CUST0414,Aabid,63,Female,South,Current,412231.46
+CUST0415,Aadil,32,Female,South,Current,317766.29
+CUST0416,Aafia,37,Male,South,Current,43528.46
+CUST0417,Aamir,32,Male,West,Fixed Deposit,127198.3
+CUST0418,Aariz,45,Male,North,Fixed Deposit,303807.63
+CUST0419,Aasma,21,Male,North,Savings,186302.69
+CUST0420,Aatif,60,Female,East,Fixed Deposit,457791.23
+CUST0421,Abbas,33,Female,North,Current,168304.86
+CUST0422,Abdul,25,Female,East,Savings,71049.6
+CUST0423,Abdullah,42,Male,East,Fixed Deposit,264473.35
+CUST0424,Abida,28,Male,South,Savings,57553.29
+CUST0425,Adil,21,Male,East,Current,174380
+CUST0426,Afreen,28,Female,North,Savings,348138.96
+CUST0427,Ahad,45,Female,North,Fixed Deposit,398916.87
+CUST0428,Ahsan,44,Female,South,Savings,83551.43
+CUST0429,Aiman,32,Male,West,Fixed Deposit,207841.81
+CUST0430,Ajmal,26,Female,North,Savings,442099.97
+CUST0431,Aleena,47,Male,West,Current,324000.04
+CUST0432,Ali,31,Female,North,Savings,196515
+CUST0433,Alina,31,Male,North,Fixed Deposit,60270.99
+CUST0434,Amaan,27,Male,East,Fixed Deposit,87007.42
+CUST0435,Ameena,60,Male,South,Fixed Deposit,39404.43
+CUST0436,Ameer,31,Male,West,Savings,178103.13
+CUST0437,Amir,29,Female,South,Current,484729.78
+CUST0438,Anas,50,Male,South,Current,471139.36
+CUST0439,Arham,35,Male,North,Current,234913.61
+CUST0440,Arisha,25,Male,West,Savings,250510.29
+CUST0441,Arsalan,60,Male,North,Savings,441950.76
+CUST0442,Asad,30,Male,North,Fixed Deposit,250597.74
+CUST0443,Asfa,53,Female,West,Savings,93968.38
+CUST0444,Asghar,26,Female,South,Current,251445.93
+CUST0445,Asim,43,Male,East,Fixed Deposit,50761.54
+CUST0446,Asiya,56,Female,West,Savings,275092.6
+CUST0447,Ayesha,32,Male,West,Fixed Deposit,88488.71
+CUST0448,Azhar,34,Male,West,Fixed Deposit,105528.74
+CUST0449,Azim,49,Female,South,Fixed Deposit,277511.94
+CUST0450,Babar,55,Female,North,Savings,308543.31
+CUST0451,Bashir,45,Male,West,Savings,127483.03
+CUST0452,Bilal,32,Male,East,Fixed Deposit,427171.64
+CUST0453,Bushra,59,Female,North,Current,496035.69
+CUST0454,Danish,59,Male,East,Current,157241.68
+CUST0455,Dawood,43,Male,South,Fixed Deposit,191543.19
+CUST0456,Ehsan,40,Male,North,Current,33529.05
+CUST0457,Eimaan,48,Female,West,Savings,448708.27
+CUST0458,Eman,38,Male,East,Current,67266.76
+CUST0459,Faheem,42,Male,West,Savings,124024.18
+CUST0460,Faiza,57,Female,North,Fixed Deposit,27028.19
+CUST0461,Faisal,26,Female,South,Current,278462.9
+CUST0462,Farah,40,Female,East,Current,351511.07
+CUST0463,Farhan,60,Female,South,Current,6055.93
+CUST0464,Fareed,32,Female,South,Fixed Deposit,65813.39
+CUST0465,Fatima,49,Male,North,Current,410115.86
+CUST0466,Fawad,27,Female,East,Current,365080.85
+CUST0467,Fazal,52,Female,West,Savings,402917.14
+CUST0468,Feroz,25,Female,East,Fixed Deposit,58622.99
+CUST0469,Gul,50,Male,West,Fixed Deposit,222852.03
+CUST0470,Gulzar,27,Female,North,Current,354028.99
+CUST0471,Habib,34,Male,West,Current,300615.07
+CUST0472,Hadi,52,Female,North,Savings,96169.71
+CUST0473,Hafsa,65,Male,West,Current,427219.2
+CUST0474,Haleema,20,Female,South,Current,340725.75
+CUST0475,Hammad,21,Female,North,Fixed Deposit,213866.15
+CUST0476,Hamid,27,Female,North,Current,186897.59
+CUST0477,Hamza,46,Female,South,Fixed Deposit,343971.4
+CUST0478,Hina,37,Male,West,Current,382356.35
+CUST0479,Humaira,55,Female,South,Savings,67868.78
+CUST0480,Husain,49,Female,South,Savings,226650.06
+CUST0481,Husna,61,Male,West,Current,169564.86
+CUST0482,Ibrahim,35,Male,South,Fixed Deposit,330001.12
+CUST0483,Imran,29,Female,West,Fixed Deposit,440207.81
+CUST0484,Inaya,18,Male,South,Savings,57601.78
+CUST0485,Iqbal,48,Male,North,Savings,38571.9
+CUST0486,Iqra,40,Male,North,Current,477106.29
+CUST0487,Irfan,37,Male,East,Current,322579.1
+CUST0488,Isha,65,Female,East,Savings,218858.64
+CUST0489,Jameel,40,Male,North,Fixed Deposit,415702.71
+CUST0490,Jannat,36,Male,West,Savings,132165.93
+CUST0491,Jawed,34,Female,South,Current,173732.73
+CUST0492,Javed,43,Female,South,Fixed Deposit,461221.73
+CUST0493,Kaif,46,Male,East,Fixed Deposit,416657.26
+CUST0494,Kamil,56,Female,West,Fixed Deposit,166107.64
+CUST0495,Karim,49,Female,South,Current,239138.12
+CUST0496,Kashif,26,Male,West,Current,310974.13
+CUST0497,Khadija,33,Male,West,Current,250658.04
+CUST0498,Khalid,51,Male,South,Savings,451392.76
+CUST0499,Khizar,62,Male,North,Current,108819.69
+CUST0500,Kiran,38,Female,East,Fixed Deposit,227674.43
+CUST0501,Komal,20,Male,South,Savings,351494.75
+CUST0502,Laiba,37,Female,East,Fixed Deposit,65205.47
+CUST0503,Laraib,49,Female,South,Current,282756.95
+CUST0504,Lubna,58,Male,East,Fixed Deposit,222336.28
+CUST0505,Maaz,63,Female,East,Current,365011.01
+CUST0506,Mahdi,26,Female,East,Fixed Deposit,347426.71
+CUST0507,Mahira,58,Male,North,Current,218311.89
+CUST0508,Mahnoor,46,Male,North,Savings,261821.82
+CUST0509,Maira,60,Female,South,Savings,133966.74
+CUST0510,Mansoor,55,Male,North,Fixed Deposit,189081.87
+CUST0511,Maria,28,Male,North,Fixed Deposit,497764.1
+CUST0512,Marwan,22,Female,North,Savings,18351.06
+CUST0513,Mehwish,57,Male,North,Current,277809.6
+CUST0514,Mina,34,Female,North,Fixed Deposit,293615.93
+CUST0515,Mohammad,54,Male,East,Savings,347095
+CUST0516,Mohammed,63,Female,North,Current,180961.69
+CUST0517,Moin,34,Female,South,Fixed Deposit,386160.4
+CUST0518,Mona,20,Male,South,Fixed Deposit,361653.51
+CUST0519,Muaz,43,Male,North,Current,372302.71
+CUST0520,Mudassir,61,Male,South,Fixed Deposit,388051.86
+CUST0521,Muhammad,65,Female,South,Current,378911.66
+CUST0522,Munawar,48,Male,East,Fixed Deposit,139715.26
+CUST0523,Muskan,36,Female,West,Current,67896.28
+CUST0524,Nabeel,57,Male,South,Current,482076.77
+CUST0525,Nabiha,57,Female,North,Savings,159944.58
+CUST0526,Nadeem,21,Female,West,Savings,448162.68
+CUST0527,Nafisa,53,Male,East,Fixed Deposit,294680.09
+CUST0528,Naila,44,Male,South,Current,317274.6
+CUST0529,Nargis,41,Female,West,Current,469999.13
+CUST0530,Nasir,21,Female,North,Fixed Deposit,77301.14
+CUST0531,Nazia,48,Female,West,Savings,54913.04
+CUST0532,Nida,58,Male,West,Current,360068.28
+CUST0533,Nigar,38,Male,East,Current,434583.15
+CUST0534,Nihal,19,Female,South,Current,351907.78
+CUST0535,Nisar,51,Female,East,Current,124684.58
+CUST0536,Noor,45,Male,West,Fixed Deposit,69646.84
+CUST0537,Numan,34,Male,South,Savings,301366.34
+CUST0538,Nusrat,21,Male,North,Current,148132.81
+CUST0539,Parveen,29,Male,West,Savings,198371.71
+CUST0540,Qadir,30,Female,North,Savings,373188.23
+CUST0541,Qasim,35,Female,North,Fixed Deposit,17598.2
+CUST0542,Qudsiya,36,Male,East,Fixed Deposit,97745.52
+CUST0543,Rafiq,57,Male,South,Current,283924.18
+CUST0544,Raheem,44,Male,West,Savings,359437.66
+CUST0545,Rahim,25,Female,East,Fixed Deposit,125782.05
+CUST0546,Rameez,55,Female,East,Current,118000.82
+CUST0547,Rashid,42,Female,West,Current,442487.72
+CUST0548,Rehana,31,Female,North,Fixed Deposit,309791.76
+CUST0549,Rida,61,Female,South,Current,13581.42
+CUST0550,Rizwan,58,Female,East,Fixed Deposit,174893.73
+CUST0551,Rubab,60,Female,South,Current,327525.56
+CUST0552,Rubina,63,Male,North,Fixed Deposit,300912.53
+CUST0553,Saad,24,Male,North,Savings,139524.13
+CUST0554,Saadia,29,Male,North,Savings,463780.57
+CUST0555,Saba,19,Male,South,Current,130609.24
+CUST0556,Sabeen,53,Male,North,Fixed Deposit,406479.31
+CUST0557,Sabir,48,Female,West,Current,493656.09
+CUST0558,Sabiya,62,Female,North,Fixed Deposit,177667.12
+CUST0559,Sadaf,56,Male,South,Fixed Deposit,197123.56
+CUST0560,Safdar,39,Female,South,Fixed Deposit,357607.42
+CUST0561,Safeer,27,Male,South,Savings,157780.85
+CUST0562,Safa,32,Female,South,Fixed Deposit,180669.93
+CUST0563,Sahil,42,Male,West,Savings,488508.05
+CUST0564,Sajid,28,Female,West,Fixed Deposit,58438.59
+CUST0565,Sakina,21,Male,West,Savings,89025.73
+CUST0566,Salim,62,Female,East,Fixed Deposit,203019.15
+CUST0567,Salman,42,Male,North,Fixed Deposit,89322.69
+CUST0568,Samina,48,Male,North,Savings,170971.62
+CUST0569,Sana,62,Male,South,Current,461092.78
+CUST0570,Sanam,24,Female,West,Fixed Deposit,458161.69
+CUST0571,Sania,64,Female,South,Current,386212.33
+CUST0572,Sarah,41,Female,South,Fixed Deposit,364718.5
+CUST0573,Sarfaraz,34,Male,South,Fixed Deposit,319550.44
+CUST0574,Shaheen,49,Male,East,Current,31808.21
+CUST0575,Shahid,23,Male,East,Fixed Deposit,130028.8
+CUST0576,Shaista,40,Female,South,Fixed Deposit,32905.76
+CUST0577,Shakir,49,Male,West,Current,418264.23
+CUST0578,Shan,58,Female,West,Savings,119540.39
+CUST0579,Shanza,52,Male,South,Savings,255004.69
+CUST0580,Shariq,31,Female,East,Current,95476.94
+CUST0581,Shazia,32,Female,North,Savings,24277.64
+CUST0582,Shehzad,21,Male,West,Fixed Deposit,75985.44
+CUST0583,Shirin,30,Male,East,Fixed Deposit,17687.53
+CUST0584,Sohail,57,Male,North,Savings,129380.68
+CUST0585,Suhail,45,Female,North,Current,424952.4
+CUST0586,Sumaiya,32,Female,East,Fixed Deposit,266516.52
+CUST0587,Sumbul,61,Female,South,Current,245918.2
+CUST0588,Tabassum,21,Female,North,Savings,177517.55
+CUST0589,Tahira,65,Female,West,Current,294080.72
+CUST0590,Tahir,53,Male,East,Fixed Deposit,178701.75
+CUST0591,Tamanna,65,Male,West,Fixed Deposit,58746.58
+CUST0592,Tariq,53,Female,South,Savings,306111.16
+CUST0593,Tehmina,64,Female,East,Fixed Deposit,163080.63
+CUST0594,Tooba,19,Male,East,Fixed Deposit,450590.72
+CUST0595,Uzair,55,Male,South,Current,210193.16
+CUST0596,Uzma,64,Female,East,Current,73199.66
+CUST0597,Wahid,31,Female,North,Savings,485485.39
+CUST0598,Waseem,32,Female,West,Fixed Deposit,319808.04
+CUST0599,Yahya,26,Female,North,Fixed Deposit,77714.45
+CUST0600,Yaseen,32,Female,East,Savings,155906.96
+CUST0601,Yasir,18,Male,East,Fixed Deposit,332284.09
+CUST0602,Yumna,35,Male,West,Savings,328456.39
+CUST0603,Zafar,59,Female,East,Current,448004.16
+CUST0604,Zaheer,61,Female,North,Current,357681.52
+CUST0605,Zahra,49,Male,West,Current,95196.99
+CUST0606,Zakir,52,Female,South,Current,195244.84
+CUST0607,Zameer,36,Female,West,Savings,466963.44
+CUST0608,Zara,39,Male,North,Savings,73932.21
+CUST0609,Zarina,30,Female,North,Savings,480786.1
+CUST0610,Zayed,63,Male,East,Current,114817.53
+CUST0611,Zeeshan,22,Male,North,Fixed Deposit,32555.76
+CUST0612,Zoya,48,Male,West,Fixed Deposit,23484.77
+CUST0613,Aadam,50,Male,North,Fixed Deposit,31276.36
+CUST0614,Aafreen,35,Female,East,Current,126914.35
+CUST0615,Aakifa,59,Female,South,Fixed Deposit,353201.89
+CUST0616,Aala,34,Female,East,Savings,480770.43
+CUST0617,Aalim,32,Male,East,Fixed Deposit,5950.31
+CUST0618,Aasim,20,Female,West,Savings,102899.88
+CUST0619,Abid,55,Male,East,Current,419496.88
+CUST0620,Adnan,36,Male,East,Fixed Deposit,482947.78
+CUST0621,Afnan,41,Female,West,Current,94963.49
+CUST0622,Afroz,36,Male,North,Current,172597.62
+CUST0623,Ahmad,38,Female,East,Savings,148502.75
+CUST0624,Aiman,49,Male,East,Savings,269323.63
+CUST0625,Aiza,29,Female,West,Current,160241.6
+CUST0626,Akbar,44,Male,West,Savings,96832.54
+CUST0627,Alishba,27,Female,West,Current,10440.1
+CUST0628,Aliza,41,Female,North,Fixed Deposit,24695.96
+CUST0629,Amjad,24,Male,South,Current,493672.11
+CUST0630,Anaya,31,Female,West,Savings,201582.43
+CUST0631,Anwar,49,Male,North,Current,291343.33
+CUST0632,Anzela,46,Female,East,Current,287705.98
+CUST0633,Arif,41,Female,North,Current,173084.35
+CUST0634,Arooj,59,Male,North,Current,265429.46
+CUST0635,Asifa,46,Female,East,Savings,456891.68
+CUST0636,Asiya,25,Male,West,Savings,477664.49
+CUST0637,Atif,38,Female,West,Current,156618.36
+CUST0638,Ayan,18,Female,West,Current,267451.88
+CUST0639,Ayaz,47,Male,North,Savings,324135.19
+CUST0640,Azlaan,54,Female,West,Current,383749.52
+CUST0641,Badar,48,Male,East,Savings,159233.44
+CUST0642,Bisma,41,Female,East,Savings,254021.99
+CUST0643,Dua,27,Female,West,Current,487922.18
+CUST0644,Duaa,34,Male,South,Current,312088.91
+CUST0645,Ebrahim,47,Female,East,Fixed Deposit,83468.51
+CUST0646,Ehsaan,39,Female,South,Fixed Deposit,29073.29
+CUST0647,Emaan,36,Female,West,Current,488889.71
+CUST0648,Erum,40,Female,North,Savings,61895.26
+CUST0649,Fahad,32,Male,East,Savings,95328.72
+CUST0650,Fahim,38,Female,West,Current,449283.9
+CUST0651,Faraz,20,Female,North,Fixed Deposit,72693.86
+CUST0652,Faryal,62,Male,North,Current,222074.74
+CUST0653,Fazila,63,Male,East,Savings,435657.54
+CUST0654,Ghazanfar,28,Female,East,Current,111836.42
+CUST0655,Hafeez,37,Male,South,Current,248926.5
+CUST0656,Hafiz,45,Female,West,Fixed Deposit,260979.62
+CUST0657,Haleem,27,Male,South,Fixed Deposit,161941.54
+CUST0658,Haniya,38,Male,East,Fixed Deposit,335437.36
+CUST0659,Haris,21,Female,East,Fixed Deposit,134757.86
+CUST0660,Hasan,56,Female,West,Current,199452.91
+CUST0661,Hassan,31,Female,North,Current,432663.76
+CUST0662,Hiba,37,Male,West,Current,115288.06
+CUST0663,Hina,34,Female,North,Fixed Deposit,326442.02
+CUST0664,Hoorain,41,Female,West,Current,337021.88
+CUST0665,Huzaifa,28,Male,East,Current,397127.92
+CUST0666,Ibtisam,29,Male,North,Savings,470979.45
+CUST0667,Ishfaq,21,Male,West,Current,49855.92
+CUST0668,Jibran,50,Male,North,Savings,153206.07
+CUST0669,Junaid,55,Male,West,Savings,198702.98
+CUST0670,Kashan,55,Female,West,Current,138576.29
+CUST0671,Khadeeja,40,Male,East,Fixed Deposit,228864.25
+CUST0672,Khadim,65,Female,West,Savings,57193.74
+CUST0673,Khalifa,57,Male,East,Fixed Deposit,444765.25
+CUST0674,Laiba,45,Female,West,Fixed Deposit,453805.95
+CUST0675,Laraib,56,Female,North,Fixed Deposit,211627.52
+CUST0676,Lubna,61,Female,West,Current,35261.55
+CUST0677,Mahad,43,Female,East,Current,378691.82
+CUST0678,Mahbub,23,Female,East,Savings,20651.22
+CUST0679,Maher,32,Female,North,Savings,483613.19
+CUST0680,Maheen,22,Male,East,Current,326750.55
+CUST0681,Maimoona,49,Male,West,Fixed Deposit,155542.49
+CUST0682,Maira,56,Male,North,Fixed Deposit,287926.58
+CUST0683,Majid,24,Male,East,Savings,59848.11
+CUST0684,Mansoor,57,Male,North,Current,181273.99
+CUST0685,Mariam,65,Female,East,Fixed Deposit,138268.03
+CUST0686,Masood,37,Male,South,Current,257162.37
+CUST0687,Mehak,18,Female,East,Savings,349586.04
+CUST0688,Meshaal,24,Male,West,Fixed Deposit,449564.59
+CUST0689,Mobeen,40,Female,East,Savings,446209.12
+CUST0690,Mona,39,Male,North,Savings,353814.15
+CUST0691,Moosa,22,Female,West,Fixed Deposit,167364.15
+CUST0692,Mustafa,43,Male,South,Savings,355188.83
+CUST0693,Muzammil,22,Female,West,Current,257405.18
+CUST0694,Nabeeha,40,Male,East,Savings,205081.68
+CUST0695,Nadim,35,Male,East,Savings,127781.67
+CUST0696,Naila,25,Male,West,Savings,423442.08
+CUST0697,Najma,65,Female,East,Savings,287672.03
+CUST0698,Nashit,20,Female,East,Savings,398763.28
+CUST0699,Nazim,59,Female,South,Current,456344.71
+CUST0700,Nayab,36,Male,North,Fixed Deposit,440376.53
+CUST0701,Nazneen,63,Male,East,Savings,399292.84
+CUST0702,Noorain,22,Male,North,Fixed Deposit,287655.54
+CUST0703,Noshad,40,Female,North,Savings,72498.41
+CUST0704,Numaira,59,Female,North,Current,185011.43
+CUST0705,Obaid,29,Female,South,Current,175441.68
+CUST0706,Parwaaz,54,Male,South,Savings,43807.77
+CUST0707,Qaiser,55,Male,South,Savings,290805.34
+CUST0708,Qamar,60,Female,South,Savings,271047.08
+CUST0709,Qudrat,28,Male,West,Current,287943.55
+CUST0710,Raees,61,Female,East,Current,25643.79
+CUST0711,Raheel,51,Female,South,Fixed Deposit,442711.88
+CUST0712,Raihan,43,Female,South,Savings,138295.35
+CUST0713,Rameen,34,Female,East,Fixed Deposit,384158.61
+CUST0714,Rania,43,Female,North,Fixed Deposit,231692.54
+CUST0715,Rizwana,36,Female,East,Current,486062.16
+CUST0716,Sabeena,23,Male,West,Current,88730.25
+CUST0717,Sabih,44,Female,East,Fixed Deposit,492394.52
+CUST0718,Saima,44,Female,South,Current,150763.17
+CUST0719,Sajida,29,Female,East,Current,417650.65
+CUST0720,Sameena,45,Male,North,Fixed Deposit,442546.18
+CUST0721,Sania,49,Female,South,Current,34566.81
+CUST0722,Saniya,64,Female,West,Savings,101323.73
+CUST0723,Sara,59,Male,South,Current,358825.94
+CUST0724,Sarwat,57,Female,North,Current,5034.42
+CUST0725,Sehar,41,Male,East,Fixed Deposit,306100.23
+CUST0726,Shaista,52,Male,East,Fixed Deposit,415905.89
+CUST0727,Shaheen,38,Male,South,Current,415942.29
+CUST0728,Shazia,22,Female,West,Savings,16192.26
+CUST0729,Shayan,41,Female,West,Savings,282730.71
+CUST0730,Shifa,27,Male,West,Fixed Deposit,17709.58
+CUST0731,Shoaib,41,Male,South,Fixed Deposit,253475.34
+CUST0732,Sohail,47,Male,East,Fixed Deposit,256166.11
+CUST0733,Subhan,19,Female,North,Savings,314810.06
+CUST0734,Sufyan,38,Male,North,Current,84113.69
+CUST0735,Sumaya,38,Female,West,Savings,247835
+CUST0736,Tabinda,39,Male,South,Fixed Deposit,283363.24
+CUST0737,Tahseen,62,Female,East,Fixed Deposit,31164.99
+CUST0738,Tamim,39,Female,North,Fixed Deposit,387838.75
+CUST0739,Tanzeel,26,Female,West,Savings,324421.38
+CUST0740,Tariq,31,Female,East,Current,47527.47
+CUST0741,Uzayr,26,Male,South,Savings,187162.11
+CUST0742,Uzma,22,Female,East,Fixed Deposit,463472.13
+CUST0743,Wajid,18,Male,West,Savings,49812.9
+CUST0744,Wasif,19,Male,East,Savings,373216.33
+CUST0745,Wijdan,33,Male,South,Savings,90831.76
+CUST0746,Yumna,38,Male,West,Savings,397833.28
+CUST0747,Zafar,36,Female,West,Fixed Deposit,497361.5
+CUST0748,Zahida,46,Male,West,Fixed Deposit,340552.24
+CUST0749,Zain,63,Female,North,Fixed Deposit,75483.32
+CUST0750,Zainab,60,Male,West,Savings,322782.37
+CUST0751,Zeeshan,63,Male,South,Savings,401810.63
+CUST0752,Zohra,41,Female,North,Fixed Deposit,460133.77
+CUST0753,Aalia  ,42,Female,East,Current,94020.45
+CUST0754,Aarib  ,28,Male,West,Current,200222.23
+CUST0755,Aasimah  ,41,Male,West,Fixed Deposit,351522.88
+CUST0756,Abdussamad  ,59,Male,North,Current,176329.27
+CUST0757,Adeel  ,54,Male,North,Savings,443024.57
+CUST0758,Adeena  ,24,Female,South,Fixed Deposit,87653.48
+CUST0759,Afzal  ,47,Female,South,Savings,127987.98
+CUST0760,Ahlam  ,51,Female,North,Current,466941.53
+CUST0761,Aimen  ,33,Male,North,Current,432493.08
+CUST0762,Aiman  ,63,Female,East,Current,204612.24
+CUST0763,Akif  ,34,Female,West,Fixed Deposit,171494.89
+CUST0764,Alaa  ,20,Female,South,Current,396030.19
+CUST0765,Aliyah  ,44,Male,South,Current,341163.03
+CUST0766,Almas  ,65,Male,East,Fixed Deposit,390260.98
+CUST0767,Amara  ,42,Male,South,Fixed Deposit,203834.8
+CUST0768,Amjad  ,61,Female,North,Savings,323483.42
+CUST0769,Anam  ,32,Female,West,Fixed Deposit,153846.88
+CUST0770,Anis  ,24,Male,West,Savings,133176.15
+CUST0771,Anjum  ,24,Female,West,Fixed Deposit,291373.46
+CUST0772,Anwar  ,44,Female,East,Fixed Deposit,375502.16
+CUST0773,Arfa  ,18,Male,East,Fixed Deposit,101714.72
+CUST0774,Arham  ,21,Female,North,Fixed Deposit,269941.61
+CUST0775,Ariz  ,40,Female,South,Current,438618.33
+CUST0776,Armaan  ,37,Male,North,Fixed Deposit,208929.94
+CUST0777,Arshi  ,24,Male,East,Savings,122594.37
+CUST0778,Aryan  ,61,Female,North,Current,364057.68
+CUST0779,Asbah  ,57,Male,East,Current,266468.62
+CUST0780,Asfi  ,48,Female,South,Savings,85236.63
+CUST0781,Asifa  ,60,Female,South,Savings,465299.92
+CUST0782,Asim  ,40,Male,East,Savings,423323.45
+CUST0783,Aslam  ,44,Male,West,Savings,465156.27
+CUST0784,Atiya  ,65,Female,West,Current,5672.09
+CUST0785,Ayesha  ,31,Male,East,Fixed Deposit,407417.91
+CUST0786,Azhar  ,24,Female,West,Savings,52846.68
+CUST0787,Aziz  ,25,Female,South,Savings,207914.79
+CUST0788,Baig  ,22,Female,East,Current,498297.02
+CUST0789,Bakhtawar  ,22,Female,East,Current,315441.29
+CUST0790,Barirah  ,29,Male,North,Fixed Deposit,429544.72
+CUST0791,Basheer  ,61,Male,South,Current,316271.97
+CUST0792,Bilquis  ,55,Female,North,Savings,136337.11
+CUST0793,Burhan  ,37,Female,North,Savings,378701.35
+CUST0794,Bushra  ,58,Male,East,Fixed Deposit,75256.76
+CUST0795,Daniya  ,42,Male,South,Savings,198316
+CUST0796,Dawood  ,54,Male,East,Fixed Deposit,461412.65
+CUST0797,Dilawar  ,61,Female,South,Fixed Deposit,194234.51
+CUST0798,Duaa  ,63,Male,West,Current,489501.84
+CUST0799,Durra  ,63,Male,West,Fixed Deposit,404504.19
+CUST0800,Eiman  ,50,Male,West,Current,116272.93
+CUST0801,Eraj  ,65,Male,South,Current,348976.85
+CUST0802,Fahima  ,24,Female,South,Fixed Deposit,434450.95
+CUST0803,Fahmida  ,30,Male,West,Savings,11755
+CUST0804,Faiqa  ,48,Male,West,Current,452525.86
+CUST0805,Faizan  ,30,Male,North,Fixed Deposit,7046.68
+CUST0806,Farida  ,59,Female,West,Savings,313070.02
+CUST0807,Farooq  ,50,Female,East,Fixed Deposit,414754.17
+CUST0808,Fathima  ,38,Male,West,Savings,220595.04
+CUST0809,Fauzia  ,54,Female,East,Fixed Deposit,195631.28
+CUST0810,Fazil  ,55,Female,South,Savings,71018.48
+CUST0811,Feroza  ,38,Female,North,Savings,348271.93
+CUST0812,Firdaus  ,23,Female,North,Current,159743.94
+CUST0813,Ghazala  ,56,Male,West,Current,111713.85
+CUST0814,Ghulam  ,38,Female,West,Current,439383.53
+CUST0815,Gohar  ,29,Male,North,Fixed Deposit,156984.52
+CUST0816,Gulnaz  ,38,Female,East,Current,177718.02
+CUST0817,Habiba  ,49,Male,North,Savings,212556.82
+CUST0818,Hafeezah  ,19,Male,West,Savings,226860.16
+CUST0819,Haleema  ,59,Male,East,Fixed Deposit,233528.71
+CUST0820,Haniah  ,36,Male,North,Savings,140410.89
+CUST0821,Haris  ,53,Male,West,Savings,258520.89
+CUST0822,Hassan  ,52,Female,East,Savings,284367.12
+CUST0823,Hibbah  ,22,Female,East,Savings,286135.05
+CUST0824,Hooriya  ,40,Male,North,Savings,22381.03
+CUST0825,Huzaifa  ,37,Female,South,Savings,78629.23
+CUST0826,Ibad  ,31,Male,North,Savings,153298.16
+CUST0827,Ibrahim  ,54,Male,South,Savings,273677.84
+CUST0828,Iffat  ,19,Female,East,Fixed Deposit,173830.22
+CUST0829,Imaan  ,45,Male,North,Fixed Deposit,34877.15
+CUST0830,Inaaya  ,52,Female,South,Fixed Deposit,463987.15
+CUST0831,Iqra  ,35,Male,South,Savings,174786.66
+CUST0832,Irshad  ,54,Male,North,Current,480105.57
+CUST0833,Irtaza  ,19,Male,West,Current,338609.57
+CUST0834,Ishaq  ,58,Female,North,Fixed Deposit,172389.63
+CUST0835,Ismail  ,37,Female,East,Current,194913.44
+CUST0836,Itqan  ,52,Female,East,Savings,115268.28
+CUST0837,Izhaan  ,52,Female,South,Fixed Deposit,476182.92
+CUST0838,Jameela  ,57,Female,South,Fixed Deposit,194714.95
+CUST0839,Jamila  ,23,Male,North,Savings,81520.34
+CUST0840,Javed  ,44,Male,South,Current,409240.36
+CUST0841,Jibril  ,49,Female,West,Fixed Deposit,199289.37
+CUST0842,Junaid  ,31,Female,South,Savings,392979.84
+CUST0843,Kabir  ,58,Male,West,Fixed Deposit,54720.03
+CUST0844,Kafeel  ,53,Male,North,Savings,253724.35
+CUST0845,Kashan  ,32,Male,North,Savings,387072.17
+CUST0846,Kashifa  ,54,Male,South,Savings,449140.25
+CUST0847,Kazim  ,23,Male,East,Current,176380.79
+CUST0848,Khair  ,55,Male,East,Fixed Deposit,33762.84
+CUST0849,Khansa  ,62,Female,South,Fixed Deposit,353277.29
+CUST0850,Kiran  ,35,Female,South,Savings,286743.06
+CUST0851,Kubra  ,45,Male,North,Current,77476.75
+CUST0852,Laiba  ,45,Male,North,Fixed Deposit,243970.23
+CUST0853,Liyana  ,49,Male,South,Current,320273.57
+CUST0854,Lubab  ,30,Male,South,Current,129982.63
+CUST0855,Lubna  ,60,Male,East,Savings,114505.53
+CUST0856,Luiza  ,47,Male,East,Current,87835.33
+CUST0857,Mahboob  ,57,Male,East,Savings,456375.86
+CUST0858,Maher  ,60,Male,North,Savings,8503.68
+CUST0859,Mahreen  ,36,Female,South,Savings,49007.92
+CUST0860,Maimoona  ,51,Male,East,Current,10683.78
+CUST0861,Malik  ,24,Female,North,Savings,397098.44
+CUST0862,Manahil  ,63,Female,East,Fixed Deposit,224946.15
+CUST0863,Maryam  ,52,Male,East,Savings,62616.4
+CUST0864,Maseeh  ,38,Female,North,Fixed Deposit,151416.73
+CUST0865,Masroor  ,56,Female,West,Fixed Deposit,463441.27
+CUST0866,Mehboob  ,37,Female,West,Current,434082.26
+CUST0867,Meher  ,33,Female,North,Current,318701.78
+CUST0868,Mehwish  ,59,Female,West,Fixed Deposit,172565.33
+CUST0869,Minal  ,42,Female,South,Current,360191.38
+CUST0870,Mishal  ,31,Female,South,Current,122139.51
+CUST0871,Moazzam  ,23,Female,East,Savings,326599.01
+CUST0872,Mohammad  ,41,Male,South,Fixed Deposit,181195.15
+CUST0873,Mohsin  ,31,Male,North,Fixed Deposit,244705.63
+CUST0874,Moin  ,43,Male,South,Fixed Deposit,225516.2
+CUST0875,Muaz  ,37,Male,East,Savings,112106.45
+CUST0876,Mubeen  ,41,Male,South,Fixed Deposit,109780.89
+CUST0877,Mujahid  ,52,Female,North,Savings,218426.33
+CUST0878,Mukhtar  ,52,Male,West,Fixed Deposit,490680.48
+CUST0879,Muniba  ,23,Male,North,Current,305061.75
+CUST0880,Munir  ,36,Female,West,Fixed Deposit,190797.37
+CUST0881,Muqaddas  ,61,Female,West,Savings,401750.72
+CUST0882,Mustaqeem  ,51,Male,East,Fixed Deposit,290784.71
+CUST0883,Nabeela  ,43,Female,South,Savings,149804
+CUST0884,Nadira  ,23,Male,East,Current,477899.3
+CUST0885,Nafisa  ,45,Female,East,Current,186394.73
+CUST0886,Naima  ,27,Female,East,Fixed Deposit,371967.11
+CUST0887,Najeeb  ,34,Male,West,Savings,434820.34
+CUST0888,Najma  ,61,Male,West,Current,216833.7
+CUST0889,Nargis  ,49,Female,West,Current,188594.66
+CUST0890,Nasira  ,61,Male,East,Fixed Deposit,86923.66
+CUST0891,Nasreen  ,52,Male,South,Savings,86859.74
+CUST0892,Nazim  ,65,Female,West,Savings,220293.53
+CUST0893,Nazir  ,27,Female,South,Savings,326993.14
+CUST0894,Nida  ,38,Male,East,Savings,188923.86
+CUST0895,Noorain  ,60,Female,West,Current,267851.91
+CUST0896,Numair  ,33,Female,East,Fixed Deposit,36097.46
+CUST0897,Nuzhat  ,47,Male,South,Current,196490.95
+CUST0898,Owais  ,46,Female,South,Savings,203095.16
+CUST0899,Parvez  ,43,Female,West,Savings,64375.38
+CUST0900,Qamar  ,56,Male,North,Current,159974.51
+CUST0901,Qasim  ,22,Male,East,Current,130623
+CUST0902,Quratulain  ,18,Female,East,Current,28231.9
+CUST0903,Raeesa  ,58,Female,North,Savings,96560.33
+CUST0904,Rafeeq  ,36,Male,West,Fixed Deposit,111639.59
+CUST0905,Rafia  ,43,Male,West,Fixed Deposit,304627.46
+CUST0906,Rafiqa  ,19,Female,North,Savings,290394.26
+CUST0907,Raheel  ,39,Female,East,Savings,488449.05
+CUST0908,Rahima  ,65,Female,South,Fixed Deposit,186076.83
+CUST0909,Rameesha  ,50,Female,West,Savings,453320.55
+CUST0910,Rania  ,53,Male,West,Savings,330527.53
+CUST0911,Rauf  ,55,Male,West,Fixed Deposit,372122.47
+CUST0912,Rayyan  ,58,Female,South,Current,91542.63
+CUST0913,Rehan  ,20,Male,West,Current,179476.34
+CUST0914,Rida  ,37,Male,West,Fixed Deposit,458617.68
+CUST0915,Rihana  ,19,Female,North,Current,141320.24
+CUST0916,Rizwan  ,31,Male,West,Fixed Deposit,299287.83
+CUST0917,Rubina  ,21,Female,West,Fixed Deposit,337055.31
+CUST0918,Ruhi  ,54,Male,West,Savings,123203.63
+CUST0919,Sabeer  ,29,Female,West,Current,87306.35
+CUST0920,Sabiha  ,25,Female,South,Savings,423669.34
+CUST0921,Sadia  ,31,Female,North,Current,46011.76
+CUST0922,Sadiqa  ,28,Female,North,Savings,426492.24
+CUST0923,Safiyya  ,49,Female,West,Savings,124270.01
+CUST0924,Saif  ,58,Male,South,Fixed Deposit,58857.21
+CUST0925,Saira  ,49,Female,East,Savings,171825.19
+CUST0926,Sajidah  ,46,Male,East,Savings,271639.72
+CUST0927,Saleem  ,24,Male,North,Savings,440697.89
+CUST0928,Salman  ,40,Female,West,Fixed Deposit,204306.31
+CUST0929,Samad  ,35,Female,North,Fixed Deposit,495434.28
+CUST0930,Sania  ,23,Female,South,Savings,27998.57
+CUST0931,Saniya  ,26,Male,North,Savings,422890.45
+CUST0932,Sarmad  ,25,Male,West,Fixed Deposit,352140.2
+CUST0933,Sarah  ,32,Female,South,Current,165625.27
+CUST0934,Seema  ,56,Male,North,Fixed Deposit,297873.45
+CUST0935,Shabana  ,43,Female,East,Current,248564.63
+CUST0936,Shaista  ,27,Female,South,Savings,233659.19
+CUST0937,Shanaya  ,55,Female,West,Fixed Deposit,85972.56
+CUST0938,Sharjeel  ,60,Female,North,Savings,484227.87
+CUST0939,Shazia  ,37,Male,South,Savings,283427.35
+CUST0940,Shifa  ,22,Female,North,Savings,484423.55
+CUST0941,Sohail  ,41,Female,West,Savings,452671.98
+CUST0942,Suhail  ,18,Female,South,Savings,130771.29
+CUST0943,Sumaira  ,19,Female,South,Fixed Deposit,121381.11
+CUST0944,Sumayya  ,64,Male,South,Fixed Deposit,406949.86
+CUST0945,Tabassum  ,52,Female,West,Savings,198352.38
+CUST0946,Taha  ,40,Male,East,Fixed Deposit,314102.25
+CUST0947,Tanzeela  ,26,Female,South,Current,311498.02
+CUST0948,Tarique  ,58,Female,South,Fixed Deposit,454286.17
+CUST0949,Tasneem  ,43,Male,East,Savings,214358.46
+CUST0950,Tazeen  ,24,Female,East,Savings,360284.62
+CUST0951,Tooba  ,44,Female,North,Current,201398.4
+CUST0952,Ubaid  ,47,Female,West,Savings,472984.46
+CUST0953,Umair  ,27,Female,West,Savings,459883.33
+CUST0954,Usama  ,46,Male,West,Fixed Deposit,365051.98
+CUST0955,Uzair  ,34,Male,North,Savings,308863.75
+CUST0956,Uzma  ,27,Female,West,Savings,33461.3
+CUST0957,Waheed  ,29,Female,North,Current,454887.27
+CUST0958,Wajahat  ,46,Female,North,Current,490353.18
+CUST0959,Waseela  ,53,Male,East,Current,442010.19
+CUST0960,Yahya  ,65,Female,East,Current,400882.46
+CUST0961,Yasir  ,36,Male,West,Savings,110790.5
+CUST0962,Yusra  ,29,Female,South,Current,133506.45
+CUST0963,Zabeen  ,57,Male,South,Savings,78975.84
+CUST0964,Zafar  ,52,Male,South,Savings,306470.89
+CUST0965,Zaheer  ,18,Female,East,Fixed Deposit,395181.13
+CUST0966,Zahida  ,21,Male,North,Savings,193724.56
+CUST0967,Zain  ,40,Male,West,Fixed Deposit,359893.25
+CUST0968,Zainab  ,30,Male,East,Savings,238959.38
+CUST0969,Zareen  ,35,Female,West,Current,96219.6
+CUST0970,Zeeshan  ,43,Male,North,Current,147764.36
+CUST0971,Zohair  ,42,Female,East,Fixed Deposit,237464.52
+CUST0972,Zoya  ,60,Female,West,Current,393709.94
+CUST0973,Zubair  ,34,Female,East,Current,88832.77
+CUST0974,Zulaikha  ,41,Female,South,Current,367644.96
+CUST0975,Karan Taneja,26,Male,North,Current,468889.09
+CUST0976,Rohan Jhaveri,32,Male,West,Current,220334.91
+CUST0977,Priya Gera,43,Male,North,Current,34056.88
+CUST0978,Deepa Chowdhury,65,Female,West,Fixed Deposit,486106.65
+CUST0979,Aamir Bakshi,62,Female,West,Savings,436810.08
+CUST0980,Vikram Banik,28,Female,South,Current,483150.09
+CUST0981,Pooja Sethi,37,Female,East,Fixed Deposit,494730.58
+CUST0982,Rajesh Basak,37,Male,North,Current,30334.98
+CUST0983,Rohan Ramaswamy,55,Male,East,Fixed Deposit,49007.04
+CUST0984,Priya Guha,47,Female,East,Current,165913.24
+CUST0985,Deepa Batra,41,Female,South,Savings,207044.52
+CUST0986,Sara Rao,41,Female,South,Fixed Deposit,222381.82
+CUST0987,Rehan,61,Female,West,Current,153606.26
+CUST0988,Anjali Gade,50,Male,North,Fixed Deposit,384334.85
+CUST0989,Yusuf hj,55,Female,East,Fixed Deposit,112428.67
+CUST0990,Rehan Garde,55,Female,South,Savings,488979.39
+CUST0991,Yusuf dt,46,Male,West,Current,216933.2
+CUST0992,Rohan Som,64,Male,East,Savings,235239.62
+CUST0993,Noor,21,Female,West,Current,391141.27
+CUST0994,Aisha ,45,Female,East,Fixed Deposit,220694.66
+CUST0995,Sameer Majumdar,44,Male,North,Savings,141518.18
+CUST0996,Rajesh Devi,42,Male,East,Current,377172.89
+CUST0997,Aamir ,40,Male,North,Fixed Deposit,275980.16
+CUST0998,Aamir Sas,64,Male,East,Savings,476041.61
+CUST0999,Deepa Mander,64,Male,North,Savings,349992.19
+CUST1000,Noor,23,Male,West,Savings,318610.34
